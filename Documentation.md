@@ -1,5 +1,6 @@
 # Структура Git репозитория
-TBD
+TBD (To Be Determined) - структура еще не определена
+
 # UML UseCase
 TBD
 
@@ -11,6 +12,5 @@ TBD
 TBD
 
 # Схема базы данных
-
 TBD
 
