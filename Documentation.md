@@ -1,8 +1,9 @@
 # Структура Git репозитория
-TBD (To Be Determined) - структура еще не определена
+
+<img width="2020" alt="git scheme" src="https://github.com/KlimSani4/LiveQ/assets/73640655/bce83d70-a106-4f26-a0b3-a646bedd1f5a">
 
 # UML UseCase
-TBD
+TBD (To Be Determined) - структура еще не определена
 
 # Диаграмма классов
 TBD
